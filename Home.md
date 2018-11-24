@@ -1,3 +1,3 @@
 Welcome to the home wiki!
 
-NZLin 
+https://nzlin.github.io/home/ 
